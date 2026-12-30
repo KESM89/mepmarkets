@@ -1,0 +1,8 @@
+<li>
+  {% include callout.html number=include.post.number trade=include.post.trade %}
+  <div>
+    <h2><a href="{{ include.post.url }}">{{ include.post.title }}</a></h2>
+    <p>{{ include.post.description }}</p>
+    <p class="quiet">{{ include.post.date | date: "%B %Y" }}</p>
+  </div>
+</li>

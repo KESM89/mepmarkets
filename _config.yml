@@ -1,0 +1,34 @@
+title: MEP Markets
+tagline: "Mechanical, electrical and plumbing stocks, from someone in the trades."
+description: "Field notes and a watchlist covering publicly traded mechanical, electrical and plumbing companies, written by a sheet metal fabricator."
+url: "https://mepmarkets.com"
+baseurl: ""
+lang: en_US
+logo: /assets/apple-touch-icon.png
+
+author:
+  name: K&E Sheet Metal, LLC
+
+markdown: kramdown
+permalink: /field-notes/:title.html
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/share.png
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

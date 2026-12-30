@@ -1,90 +1,47 @@
 # MEP Markets
 
-Delayed quotes, earnings dates, news, and long-term analysis for publicly traded companies in the mechanical, electrical, plumbing, and building systems sectors.
+Field notes and a watchlist for publicly traded mechanical, electrical and plumbing companies.
 
-**Live site:** [mepmarkets.com](https://mepmarkets.com)
+Live at [mepmarkets.com](https://mepmarkets.com). Jekyll on GitHub Pages: commit to `main` and the site rebuilds itself in a minute or two.
 
----
+## Publish a field note
 
-## Site structure
+Add one file to `_posts/`, named `YYYY-MM-DD-short-name.md`:
 
 ```
-/
-├── index.html              Main watchlist page
-├── about.html              About the site
-├── manage.html             Browser-based watchlist manager
-├── stocks.json             Editable company list
-├── field-notes/
-│   ├── index.html          Field Notes listing page
-│   └── [post].html         Individual posts (add as needed)
-└── README.md
+---
+title: "Full title of the post"
+short_title: "Shorter version for the home page (optional)"
+description: "One or two sentences. Shows on the home page and in Google."
+number: 2
+trade: M
+---
+
+Write the post here in Markdown.
 ```
 
----
+- `number` is the next number in line. `trade` is M, E, P or MEP. They fill the circle next to the title.
+- The newest post goes to the top of the home page and Field Notes by itself.
+- The address is `/field-notes/short-name.html`.
 
-## Adding companies to the watchlist
+## Change the watchlist
 
-### Option 1 — Edit stocks.json (permanent, affects all visitors)
+Edit `stocks.json`. Each company needs `symbol`, `name` and `category` (HVAC, Mechanical, Electrical or Plumbing). `ir` is the investor page. `news` is the name a headline must contain to show up under Headlines.
 
-Open `stocks.json` in GitHub's web editor and add an entry:
+The five on the home page are listed in `index.html`, in `data-symbols`.
 
-```json
-{ "symbol": "XYZ", "name": "Company Name", "sector": "Your Sector", "ir": "https://ir.example.com" }
-```
+`/manage.html` adds companies in your own browser only.
 
-Fields:
-- `symbol` — NYSE/NASDAQ ticker (required)
-- `name` — Full company name (required)
-- `sector` — Your sector label, e.g. "OEM / Equipment" (optional)
-- `ir` — Investor relations URL (optional)
+## Files
 
-Commit the change. GitHub Pages will rebuild in under a minute and the new company will appear on the watchlist automatically.
+| File | What it is |
+|---|---|
+| `index.html` | Home page |
+| `field-notes/index.html` | List of posts |
+| `watchlist.html` | Full watchlist, headlines, company links |
+| `about.html` | About |
+| `assets/site.css` | All colors and styles |
+| `assets/quotes.js` | Prices and headlines, from Finnhub |
+| `_layouts/`, `_includes/` | Page frame and the post circle |
 
-### Option 2 — Use the Manage page (browser only, personal)
-
-Go to `/manage.html` on the live site. Enter a ticker, name, sector, and optional IR link. The company is saved to your browser's localStorage and merged into your personal watchlist. This does not affect other visitors.
-
----
-
-## Publishing a field note
-
-1. Create a new file in `/field-notes/` — e.g. `field-notes/wso-watsco-distribution.html`
-2. Copy `field-notes/circle-of-competence.html` as your template — it has all the right styles and structure
-3. Add a link to the new post in `field-notes/index.html` in the published section, and move it out of the stub list
-4. Commit both files
-
----
-
-## GitHub Pages setup
-
-1. Create a new repository named `mepmarkets` (or any name)
-2. Upload all files maintaining the folder structure
-3. Go to **Settings → Pages → Branch: main → / (root)**
-4. Save — site goes live at `https://yourusername.github.io/mepmarkets/`
-5. Add a custom domain in Settings → Pages → Custom domain → `mepmarkets.com`
-6. Update DNS at your registrar:
-   - Add four A records pointing to GitHub's IPs:
-     ```
-     185.199.108.153
-     185.199.109.153
-     185.199.110.153
-     185.199.111.153
-     ```
-   - Add a CNAME record: `www` → `yourusername.github.io`
-
----
-
-## Data sources
-
-- **Quotes, P/E, earnings dates, analyst targets** — Yahoo Finance (unofficial API, delayed)
-- **News headlines** — Yahoo Finance search API
-- **IR links** — Manually maintained in stocks.json
-- **SEC links** — Auto-generated from ticker symbol via EDGAR
-
-All data fetched client-side via [corsproxy.io](https://corsproxy.io). No server required.
-
----
-
-## Disclaimer
-
-Not investment advice. Delayed quotes. For informational purposes only.
+Quotes are delayed. Not investment advice.

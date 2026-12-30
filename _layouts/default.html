@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#26242A">
+{% if page.noindex %}<meta name="robots" content="noindex">
+{% endif %}{% seo %}
+{% feed_meta %}
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/">
+      <svg width="36" height="36" viewBox="0 0 40 40" fill="none" stroke="#FF5C95" stroke-width="2.6" aria-hidden="true"><rect x="6" y="6" width="28" height="28"></rect><path d="M6 34L34 6"></path></svg>
+      <span>MEP Markets</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="/field-notes/"{% if page.section == "notes" or page.layout == "post" %} aria-current="page"{% endif %}>Field Notes</a>
+      <a href="/watchlist.html"{% if page.section == "watchlist" %} aria-current="page"{% endif %}>Watchlist</a>
+      <a href="/about.html"{% if page.section == "about" %} aria-current="page"{% endif %}>About</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+{{ content }}
+</main>
+<footer class="bottom">
+  <div class="wrap">
+    <span>Not investment advice. Quotes are delayed.</span>
+    <nav aria-label="Kevin's other sites">
+      <a href="https://knockingtin.com">Knocking Tin</a>
+      <a href="https://kesheetmetal.com">K&amp;E Sheet Metal</a>
+      <a href="https://kevinraymond.me">Kevin Raymond</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-head">
+    {% include callout.html number=page.number trade=page.trade %}
+    <div>
+      <h1>{{ page.title }}</h1>
+      <p class="quiet"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%B %Y" }}</time></p>
+    </div>
+  </header>
+  <div class="prose">
+{{ content }}
+  </div>
+  <footer class="post-foot quiet">
+    <p>K&amp;E Sheet Metal, LLC, Queensbury, NY</p>
+    <p>Nothing on this site constitutes investment advice. The author is not a licensed financial advisor or registered investment professional. All content reflects personal perspective and trade experience only.</p>
+    <p><a href="/field-notes/">All field notes</a></p>
+  </footer>
+</article>

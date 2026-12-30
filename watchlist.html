@@ -1,0 +1,29 @@
+---
+layout: default
+title: Watchlist
+section: watchlist
+description: "Delayed quotes for 17 publicly traded HVAC, mechanical, electrical and plumbing companies, with headlines and links to their filings."
+---
+<section>
+  <div class="section-head">
+    <h1>Watchlist</h1>
+    <span class="status" id="status" role="status">Loading prices</span>
+  </div>
+  <div class="tabs" id="tabs" role="group" aria-label="Filter by trade"></div>
+  <div class="scroll" tabindex="0" role="region" aria-label="Watchlist prices">
+    <table class="quotes full" id="quotes">
+      <thead><tr><th scope="col">Company</th><th scope="col">Price</th><th scope="col">Day</th><th scope="col">Market cap</th><th scope="col">P/E</th><th scope="col">Dividend</th><th scope="col">52-week range</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <noscript><p>Prices need JavaScript turned on.</p></noscript>
+</section>
+<section>
+  <h2 style="margin-bottom: 16px">Headlines this week</h2>
+  <ul class="news" id="news"><li class="quiet">Loading headlines</li></ul>
+</section>
+<section>
+  <h2 style="margin-bottom: 16px">Company pages and filings</h2>
+  <ul class="links" id="links"></ul>
+</section>
+<script src="/assets/quotes.js" defer></script>
