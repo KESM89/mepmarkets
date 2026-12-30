@@ -9,6 +9,10 @@ logo: /assets/apple-touch-icon.png
 author:
   name: Kevin Raymond
 
+# Visitor counting (goatcounter.com, no cookies). The site's code there, the part
+# before .goatcounter.com. Leave it empty to turn counting off.
+goatcounter: "mepmarkets"
+
 markdown: kramdown
 permalink: /field-notes/:title.html
 
