@@ -13,6 +13,6 @@ trade: M
 
 **Do the two match?** On the work, yes. Leaving out the company it bought, Watsco's sales were flat in the first quarter, up 1% in the second and up 4% in the third. The stock price is telling a different story.
 
-**What I'm watching.** It's tough to get a good read around the holidays. January will tell me more.
+**What I'm watching.** It's tough to get a good read around the holidays. But since 2007, Watsco's stock has gone up from New Year's to the end of March in 16 of 20 years. We'll see if this winter makes it 17.
 
-*Numbers: [Watsco's third quarter results](https://www.sec.gov/Archives/edgar/data/0000105016/000119312526432680/wso-ex99_1.htm), October 27, 2026.*
+*Numbers: [Watsco's third quarter results](https://www.sec.gov/Archives/edgar/data/0000105016/000119312526432680/wso-ex99_1.htm), October 27, 2026. Prices from [Yahoo Finance](https://finance.yahoo.com/quote/WSO/history/), not counting dividends.*
