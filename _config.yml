@@ -7,7 +7,7 @@ lang: en_US
 logo: /assets/apple-touch-icon.png
 
 author:
-  name: K&E Sheet Metal, LLC
+  name: Kevin Raymond
 
 markdown: kramdown
 permalink: /field-notes/:title.html
