@@ -43,7 +43,7 @@
       if (v && v.metric) {
         var m = v.metric;
         v = { metric: { marketCapitalization: m.marketCapitalization, peTTM: m.peTTM, peBasicExclExtraTTM: m.peBasicExclExtraTTM,
-          dividendYieldIndicatedAnnual: m.dividendYieldIndicatedAnnual, '52WeekHigh': m['52WeekHigh'], '52WeekLow': m['52WeekLow'] } };
+          dividendIndicatedAnnual: m.dividendIndicatedAnnual, '52WeekHigh': m['52WeekHigh'], '52WeekLow': m['52WeekLow'] } };
       }
       try { sessionStorage.setItem(k, JSON.stringify({ t: Date.now(), v: v })); } catch (e) {}
       return v;
@@ -67,7 +67,7 @@
       if (!isShort) {
         h += '<td>' + cap(m.marketCapitalization) + '</td>' +
           '<td>' + num(m.peTTM == null ? m.peBasicExclExtraTTM : m.peTTM, 1) + '</td>' +
-          '<td>' + (m.dividendYieldIndicatedAnnual ? num(m.dividendYieldIndicatedAnnual, 2) + '%' : '–') + '</td>';
+          '<td>' + (live && m.dividendIndicatedAnnual ? num(m.dividendIndicatedAnnual / q.c * 100, 2) + '%' : '–') + '</td>';
       }
       return h + '<td class="dim range">' + range + '</td></tr>';
     }).join('');
