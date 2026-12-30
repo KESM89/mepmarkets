@@ -45,6 +45,7 @@ p { margin: 0; }
 .top nav a:hover, .top nav a[aria-current] { color: var(--pink); }
 .bottom { border-top: 1px solid var(--line); background: var(--bg); color: var(--quiet); font-size: 16px; }
 .bottom .wrap { padding-top: 18px; padding-bottom: 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; }
+.bottom p { max-width: 640px; }
 .bottom nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
 .bottom nav a { display: flex; align-items: center; min-height: 44px; }
 
